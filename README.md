@@ -6,8 +6,7 @@
 
 # Hi there 👋, I'm Mark Talamson
 
-### ERP Systems Builder | Legal Technology Developer | Applied AI Systems Developer | Mobile Applications Developer | Machine Learning Enthusiast
-
+### ERP Systems | Legal Technology | AI Systems | Mobile Applications
 I'm a software developer, living in Kenya and passionate about building technology that solves real-world problems.
 
 🔭 Currently working on **InLaw Legal**, an all in one, AI powered legal practice management system that combines:
