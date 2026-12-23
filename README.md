@@ -6,24 +6,24 @@
 
 # Hi there 👋, I'm Mark Talamson
 
-### Mobile Developer | Machine Learning Enthusiast | Embedded Systems Builder
+### ERP Systems Builder | Legal Technology Developer | Applied AI Systems Developer | Mobile Applications Developer | Machine Learning Enthusiast
 
-I'm a software developer from Kenya passionate about building technology that solves real-world problems.
+I'm a software developer, living in Kenya and passionate about building technology that solves real-world problems.
 
-🔭 Currently working on **Q-Cash**, an Early Revenue Access platform for informal SMEs that combines:
-- Flutter mobile applications
-- Laravel backend APIs
-- Machine Learning for revenue prediction and risk assessment
-- USSD services through Africa's Talking
-- PostgreSQL databases
+🔭 Currently working on **InLaw Legal**, an all in one, AI powered legal practice management system that combines:
+- ERP system backends
+- Document management, form filling, signatures and logged activities tracking
+- RAG aiding in faster case research
+- Generative AI for document drafting
+- AI policy and security management
+- Mobile and Web user interfaces
 
 🌱 Currently learning and exploring:
-- Advanced Machine Learning
-- Financial Technology (FinTech)
-- Embedded Systems with ESP32
-- MLOps and Model Deployment
-- Scalable Backend Architecture
-
+- Frappe framework development
+- Laravel Rust
+- Advanced machine learning
+- Model Routing and Fallback architecture
+- 
 ---
 
 ## 🚀 Tech Stack
@@ -37,9 +37,9 @@ Flutter & Dart
 ---
 
 ### 🧠 Backend Development
-Laravel & PHP
+Laravel, PHP & Rust
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,php" height="60" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,rust" height="60" />
 </div>
 
 ---
@@ -60,28 +60,20 @@ PostgreSQL, MySQL & SQLite
 
 ---
 
-### 🔌 Embedded Systems & IoT
-Arduino, Raspberry Pi & Python
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,python" height="60" />
-</div>
-
----
-
 ### 🛠️ Tools & DevOps
 Git, GitHub, Linux, VS Code & Docker
 <div align="left">
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker" height="60" />
 </div>
 
-## 💡 Featured Project
+## 💡 Featured Projects
 
 ### Q-Cash
-A machine learning-powered Early Revenue Access platform designed for Kenya's informal SMEs.
+A machine learning-powered, dynamic cash advances platform designed for Kenya's Micro and Small Enterprises.
 
 **Key Features**
-- Revenue prediction using Random Forest Regression
-- Credit risk assessment using Random Forest Classification
+- Revenue prediction using XGBoost
+- Risk classification
 - Mobile application for business owners
 - USSD support for accessibility
 - Data-driven lending decisions
